@@ -1,3 +1,192 @@
+/* Reset básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 body {
-    background-color: gray;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Menu superior (header.php) */
+nav {
+    background-color: #2c3e50;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Destaque simples no link Novo produto */
+nav a[href="produto.php"] {
+    background-color: #28a745;
+    text-decoration: none;
+}
+
+nav a[href="produto.php"]:hover {
+    background-color: #218838;
+}
+
+nav form {
+    margin-left: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+nav span {
+    color: #ddd;
+    font-size: 14px;
+}
+
+nav button {
+    background-color: #dc3545;
+}
+
+/* Caixa principal */
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+/* Mensagens de aviso */
+p.aviso {
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-color: #e2e3e5;
+}
+
+p.aviso.sucesso {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+p.aviso.erro {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Links gerais */
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Organização do formulário (Novo produto / Edição) */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+}
+
+form p, form div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input, select, textarea {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Botões */
+button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #28a745;
+    color: #fff;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button.perigo {
+    background-color: #dc3545;
+}
+
+/* Tabela de produtos (index.php) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #2c3e50;
+    color: #fff;
+}
+
+tr.baixo {
+    background-color: #ffeaea;
+    color: #a94442;
+}
+
+td.acoes {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+td.acoes a {
+    padding: 5px 10px;
+    background-color: #eee;
+    color: #333;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+td.acoes form {
+    display: inline;
 }
